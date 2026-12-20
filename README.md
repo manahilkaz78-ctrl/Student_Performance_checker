@@ -39,3 +39,4 @@ The project prepares the dataset for a future Pass/Fail prediction model. No mac
 
 ## Conclusion
 This project demonstrates basic data analysis, visualization, and machine learning data preparation using Python.
+Dataset contains 16 student records for performance analysis.
